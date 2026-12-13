@@ -44,7 +44,7 @@ jobs:
                   yarn verify:dist
                   yarn test:coverage
             - name: Upload coverage to Codecov
-              uses: codecov/codecov-action@v5
+              uses: codecov/codecov-action@v7
               with:
                   files: ./coverage/coverage-final.json
                   flags: unittests
@@ -62,7 +62,7 @@ jobs:
               with:
                   ref: ${{ github.ref }}
             - name: Upload sample files
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v6
               with:
                   name: samples
                   path: samples/
@@ -74,7 +74,7 @@ jobs:
                   yarn
                   yarn build-storybook
             - name: Upload Storybook artifact
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v6
               with:
                   name: storybook-static
                   path: storybook-static/
@@ -88,16 +88,16 @@ jobs:
             contents: write
         steps:
             - name: Download samples artifact
-              uses: actions/download-artifact@v4
+              uses: actions/download-artifact@v6
               with:
                   name: samples
                   path: samples
             - name: Download Storybook artifact
-              uses: actions/download-artifact@v4
+              uses: actions/download-artifact@v6
               with:
                   name: storybook-static
             - name: Deploy
-              uses: peaceiris/actions-gh-pages@v3
+              uses: peaceiris/actions-gh-pages@v4
               with:
                   github_token: ${{ secrets.GITHUB_TOKEN }}
                   publish_dir: .
@@ -120,7 +120,7 @@ jobs:
             is_upgraded_version: ${{ steps.step1.outputs.is_upgraded_version }}
             is_pre_release: ${{steps.step1.outputs.is_pre_release }}
         steps:
-            - uses: garronej/ts-ci@v2.1.0
+            - uses: garronej/ts-ci@v2.1.5
               id: step1
               with:
                   action_name: is_package_json_version_upgraded
