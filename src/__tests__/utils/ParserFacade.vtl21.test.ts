@@ -36,9 +36,7 @@ describe("ParserFacade + VTL 2.1 (SDMX + Trevas dedup)", () => {
     it("parses assignment scripts with start", () => {
         expect(validateStart("ds := 1;")).toEqual([]);
         expect(
-            validateStart(
-                'ds_out := ds_in [calc c := case when r < 0.2 then "Low" else "High"];'
-            )
+            validateStart('ds_out := ds_in [calc c := case when r < 0.2 then "Low" else "High"];')
         ).toEqual([]);
     });
 
