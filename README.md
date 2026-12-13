@@ -28,6 +28,8 @@ yarn add @making-sense/antlr-editor
 yarn add @making-sense/antlr-editor @making-sense/vtl-2-1-antlr-tools-ts @making-sense/vtl-2-1-monaco-tools-ts
 ```
 
+VTL 2.1 tools (`@making-sense/vtl-2-1-antlr-tools-ts` **^1.1.0**) follow the same grammar as Trevas Java: official **SDMX-VTL 2.1** plus the `expr` / `exprComponent` dedup patch, on `@making-sense/antlr4ng` **^3.0.17**. Use `initialRule: "expr"` for expression fields and `"start"` for full scripts.
+
 ## 🚀 Quick Start
 
 ### Basic Usage
