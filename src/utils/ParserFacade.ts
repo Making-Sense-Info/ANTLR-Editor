@@ -1,4 +1,5 @@
-import { ANTLRErrorListener, CharStream, CommonTokenStream, Token } from "@making-sense/antlr4ng";
+import type { ANTLRErrorListener } from "@making-sense/antlr4ng";
+import { CharStream, CommonTokenStream, Token } from "../antlr4ng";
 
 class Error {
     startLine: number;

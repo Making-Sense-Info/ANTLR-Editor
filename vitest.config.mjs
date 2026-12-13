@@ -43,8 +43,7 @@ export default defineConfig({
             "monaco-editor/esm/vs/editor/editor.api": resolve(
                 __dirname,
                 "./src/__tests__/mocks/monaco-editor/esm/vs/editor/editor.api.js"
-            ),
-            "@making-sense/antlr4ng": resolve(__dirname, "./src/__tests__/mocks/antlr4ng.js")
+            )
         }
     },
     define: {

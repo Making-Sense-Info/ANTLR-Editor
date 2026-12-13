@@ -1,4 +1,5 @@
-import { Lexer, Parser } from "@making-sense/antlr4ng";
+import type { Lexer, Parser } from "@making-sense/antlr4ng";
+import { Lexer as AntlrLexer } from "../antlr4ng";
 import { Log } from "../utils/log";
 import { VocabularyPack } from "../utils/vocabularyPack";
 import { RuleToken } from "./ruleToken";
@@ -145,7 +146,7 @@ export class RuleTokenizer<L extends Lexer, P extends Parser> {
                     type = TokenType.Operator;
                     value = this.vocabulary.operator(symbolicIndex);
                 }
-            } else if (name in Lexer) {
+            } else if (name in AntlrLexer) {
                 type = TokenType.Operator;
             } else if (this.vocabulary.isRuleName(name)) {
                 type = TokenType.Rule;

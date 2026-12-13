@@ -1,5 +1,4 @@
-import { Lexer } from "@making-sense/antlr4ng";
-import { Parser } from "@making-sense/antlr4ng";
+import type { Lexer, Parser } from "@making-sense/antlr4ng";
 import { IRange, languages as Languages } from "monaco-editor";
 
 export interface Tools {
