@@ -54,8 +54,8 @@
     "devDependencies": {
         "@making-sense/vtl-2-0-antlr-tools-ts": "^2.0.2",
         "@making-sense/vtl-2-0-monaco-tools-ts": "^0.1.1",
-        "@making-sense/vtl-2-1-antlr-tools-ts": "^1.0.6",
-        "@making-sense/vtl-2-1-monaco-tools-ts": "^1.0.2",
+        "@making-sense/vtl-2-1-antlr-tools-ts": "^1.1.0",
+        "@making-sense/vtl-2-1-monaco-tools-ts": "^1.1.0",
         "@storybook/addon-docs": "10.5.10",
         "@storybook/addon-links": "10.5.10",
         "@storybook/addon-webpack5-compiler-swc": "^4.0.3",
@@ -93,7 +93,7 @@
         "vite": "^8.2.2"
     },
     "dependencies": {
-        "@making-sense/antlr4ng": "^3.0.16",
+        "@making-sense/antlr4ng": "^3.0.17",
         "@monaco-editor/react": "^4.7.0",
         "debug": "^4.4.3",
         "monaco-editor": "^0.56.0"
@@ -109,7 +109,7 @@
         "node": ">=20.19.0"
     },
     "resolutions": {
-        "@making-sense/antlr4ng": "^3.0.16",
+        "@making-sense/antlr4ng": "^3.0.17",
         "monaco-editor": "^0.56.0"
     }
 }

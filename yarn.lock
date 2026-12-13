@@ -578,10 +578,10 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@making-sense/antlr4ng@^3.0.16":
-  version "3.0.16"
-  resolved "https://registry.yarnpkg.com/@making-sense/antlr4ng/-/antlr4ng-3.0.16.tgz#13296f8c5728703b86c58149ea242f10dcd05666"
-  integrity sha512-mh6VokrVIXYaVPkVd9uPMNFnYckSWXGGpRGIIWb6h1INoi53ubzazlqosapx+1LkzXGjHxBRlzP1wsmE1KwsDw==
+"@making-sense/antlr4ng@^3.0.17":
+  version "3.0.17"
+  resolved "https://registry.yarnpkg.com/@making-sense/antlr4ng/-/antlr4ng-3.0.17.tgz#4e3abd402309df0ff4535515f4b7841cb38cb166"
+  integrity sha512-fpsGG7cXeqZwwiIZ16Endik/5lhR8qn7GPZ90/BJh3RrlgcWcnH0jWdsr1KJ0qECTbpHuYVCjtZ1AUtvP2Y0Wg==
 
 "@making-sense/vtl-2-0-antlr-tools-ts@^2.0.2":
   version "2.0.2"
@@ -593,15 +593,15 @@
   resolved "https://registry.yarnpkg.com/@making-sense/vtl-2-0-monaco-tools-ts/-/vtl-2-0-monaco-tools-ts-0.1.1.tgz#d672ecc6cbe1447ec1dbf468e6addceb8f6819fc"
   integrity sha512-INBmueGoDLFthRsea1+lUAQlFSMR6PIKOtAH0csc9xkbdoWRTkXUEK0gZExz6jfPBuBR49nqHwy8fI6K/3MXdg==
 
-"@making-sense/vtl-2-1-antlr-tools-ts@^1.0.6":
-  version "1.0.6"
-  resolved "https://registry.yarnpkg.com/@making-sense/vtl-2-1-antlr-tools-ts/-/vtl-2-1-antlr-tools-ts-1.0.6.tgz#dda3f5725c881d1756a46b9b614028e219f416e8"
-  integrity sha512-/0Br22MKNrnssEMI94n3ztTjob9zK8TpEha5wM/n6Z1YWRIbidvFLtyoCf3C/Kh7Hm62q8AsnQ4NM3gyGgCF0Q==
+"@making-sense/vtl-2-1-antlr-tools-ts@^1.1.0":
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/@making-sense/vtl-2-1-antlr-tools-ts/-/vtl-2-1-antlr-tools-ts-1.1.0.tgz#134ef45f4c45e20676f6177cc26a91e230fc4fa3"
+  integrity sha512-SbpzhYU8aRK2XJTJCbrQPOgcmTxcZeV2lEpF+CRiXYHuCemdkGd2ntzKRQzmw1AiWG1UhYPc3+AxbTj8+xhzuQ==
 
-"@making-sense/vtl-2-1-monaco-tools-ts@^1.0.2":
-  version "1.0.2"
-  resolved "https://registry.yarnpkg.com/@making-sense/vtl-2-1-monaco-tools-ts/-/vtl-2-1-monaco-tools-ts-1.0.2.tgz#7bb19fba63fd7398adf2475f430b04a71a6445a9"
-  integrity sha512-sCelpsqLrQvo4CfRdEq8La/y9Z2I3PJAuiYtphoYxgwiS7He4J3R02xkuXDP0l9g1Z5DC50JQygtVJIOUR4yIQ==
+"@making-sense/vtl-2-1-monaco-tools-ts@^1.1.0":
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/@making-sense/vtl-2-1-monaco-tools-ts/-/vtl-2-1-monaco-tools-ts-1.1.0.tgz#8640497986dc2af22a83b3225189d5a75086128d"
+  integrity sha512-gTQr75yDyVRr3++pwN1tQy6zlkkjI4Q4v/pYuWX9WUTJ1iv8DSgMovLEP17qWZ9Hj9rgbZS5znsfLCPzZnXT/A==
 
 "@mdx-js/react@^3.0.0":
   version "3.1.1"
