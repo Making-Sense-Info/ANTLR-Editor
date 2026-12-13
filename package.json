@@ -1,6 +1,6 @@
 {
     "name": "@making-sense/antlr-editor",
-    "version": "2.10.1",
+    "version": "2.10.2",
     "description": "ANTLR Typescript editor",
     "repository": {
         "type": "git",
