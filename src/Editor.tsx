@@ -324,8 +324,8 @@ function Editor({
                 console.debug("Could not patch Monaco rendering coordinator (non-critical)");
             }
 
-            // Monaco Editor markers will automatically show error tooltips on hover
-            // No need for custom hover provider as it causes duplicates
+            // Marker messages are surfaced via languages.registerHoverProvider
+            // (see providers.ts) so hover works in embedded hosts.
 
             // Ensure theme is applied for proper error highlighting
             if (!isTestEnvironment && mon?.editor) {
@@ -674,6 +674,7 @@ function Editor({
                             // Keep hover / marker popups visible when the host
                             // embeds a short editor inside overflow:hidden layouts.
                             fixedOverflowWidgets: true,
+                            hover: { enabled: true },
                             ...options
                         }}
                     />

@@ -46,6 +46,7 @@ export const getBracketsConfiguration = (): languages.LanguageConfiguration => {
 // Improved provider management with proper cleanup
 class ProviderManager {
     private completionItemDispose: IDisposable | undefined = undefined;
+    private hoverDispose: IDisposable | undefined = undefined;
     private registeredLanguages = new Set<string>();
     private registeredThemes = new Set<string>();
 
@@ -57,6 +58,14 @@ class ProviderManager {
                 console.warn("Error disposing completion item provider:", error);
             }
             this.completionItemDispose = undefined;
+        }
+        if (this.hoverDispose) {
+            try {
+                this.hoverDispose.dispose();
+            } catch (error) {
+                console.warn("Error disposing hover provider:", error);
+            }
+            this.hoverDispose = undefined;
         }
     }
 
@@ -105,10 +114,45 @@ class ProviderManager {
                             console.warn("Error disposing previous completion provider:", error);
                         }
                     }
+                    if (this.hoverDispose) {
+                        try {
+                            this.hoverDispose.dispose();
+                        } catch (error) {
+                            console.warn("Error disposing previous hover provider:", error);
+                        }
+                    }
 
                     // Register new completion provider
                     this.completionItemDispose = monaco.languages.registerCompletionItemProvider(id, {
                         provideCompletionItems: getSuggestions(tools, { variables })
+                    });
+
+                    // Explicit marker hover: built-in MarkerHoverParticipant is unreliable
+                    // in embedded hosts (Docusaurus / short editors / overflow stacks).
+                    this.hoverDispose = monaco.languages.registerHoverProvider(id, {
+                        provideHover(model, position) {
+                            const markers = monaco.editor.getModelMarkers({ resource: model.uri });
+                            const hits = markers.filter(
+                                marker =>
+                                    marker.startLineNumber <= position.lineNumber &&
+                                    marker.endLineNumber >= position.lineNumber &&
+                                    marker.startColumn <= position.column &&
+                                    marker.endColumn >= position.column
+                            );
+                            if (hits.length === 0) {
+                                return null;
+                            }
+                            const startLine = Math.min(...hits.map(m => m.startLineNumber));
+                            const endLine = Math.max(...hits.map(m => m.endLineNumber));
+                            const startColumn = Math.min(...hits.map(m => m.startColumn));
+                            const endColumn = Math.max(...hits.map(m => m.endColumn));
+                            return {
+                                range: new monaco.Range(startLine, startColumn, endLine, endColumn),
+                                contents: hits.map(marker => ({
+                                    value: marker.message
+                                }))
+                            };
+                        }
                     });
 
                     // Configure suggest widget
