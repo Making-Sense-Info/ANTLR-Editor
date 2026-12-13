@@ -670,7 +670,12 @@ function Editor({
                         }}
                         theme={theme}
                         language={tools.id}
-                        options={options}
+                        options={{
+                            // Keep hover / marker popups visible when the host
+                            // embeds a short editor inside overflow:hidden layouts.
+                            fixedOverflowWidgets: true,
+                            ...options
+                        }}
                     />
                 )}
             </div>
